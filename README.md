@@ -374,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3637-trionic-array-i](https://github.com/Harsimar8/Leet_Code/tree/master/3637-trionic-array-i) |
 | [3640-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/Harsimar8/Leet_Code/tree/master/3640-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3719-longest-balanced-subarray-i](https://github.com/Harsimar8/Leet_Code/tree/master/3719-longest-balanced-subarray-i) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Harsimar8/Leet_Code/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3863-power-grid-maintenance](https://github.com/Harsimar8/Leet_Code/tree/master/3863-power-grid-maintenance) |
 | [3934-smallest-unique-subarray](https://github.com/Harsimar8/Leet_Code/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Harsimar8/Leet_Code/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -969,6 +970,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/Harsimar8/Leet_Code/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/Harsimar8/Leet_Code/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/Harsimar8/Leet_Code/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Harsimar8/Leet_Code/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Monotonic Stack
 |  |
 | ------- |
